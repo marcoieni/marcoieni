@@ -54,6 +54,8 @@ Here are some ideas to get you started:
   <img align="right" alt="GitHub Repo stars" src="https://img.shields.io/github/stars/MarcoIeni/multicheese?style=social">
 - **[marcoieni/gigi](https://github.com/marcoieni/gigi)** CLI utils and dashboard for GitHub.
   <img align="right" alt="GitHub Repo stars" src="https://img.shields.io/github/stars/MarcoIeni/gigi?style=social">
+- **[marcoieni/chatgato](https://github.com/marcoieni/chatgato)** ChatGPT Stream Deck plugin.
+  <img align="right" alt="GitHub Repo stars" src="https://img.shields.io/github/stars/MarcoIeni/chatgato?style=social">
 
 ---
 
