@@ -56,6 +56,8 @@ Here are some ideas to get you started:
   <img align="right" alt="GitHub Repo stars" src="https://img.shields.io/github/stars/MarcoIeni/gigi?style=social">
 - **[marcoieni/chatgato](https://github.com/marcoieni/chatgato)** ChatGPT Stream Deck plugin.
   <img align="right" alt="GitHub Repo stars" src="https://img.shields.io/github/stars/MarcoIeni/chatgato?style=social">
+- **[marcoieni/bradipo](https://github.com/marcoieni/bradipo)** macOS menu bar app that gently reminds you to take breaks.
+  <img align="right" alt="GitHub Repo stars" src="https://img.shields.io/github/stars/MarcoIeni/bradipo?style=social">
 
 ---
 
